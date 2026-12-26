@@ -1,0 +1,115 @@
+{
+  "full_name": "Ayush Deepak Jaiswal",
+  "location": "Nagpur, India",
+  "github_url": "https://github.com/Ayush-jaiswal18",
+  "linkedin_url": "https://www.linkedin.com/in/ayush--jaiswal/",
+  "projects": [
+    {
+      "name": "Eventora",
+      "description": "A full-stack event booking application with authentication, role-based access, event management, ticket booking, and cancellation. It includes atomic seat reservation and automated testing.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "Prisma",
+        "Jest"
+      ],
+      "github_url": "https://github.com/Ayush-jaiswal18/Eventora",
+      "live_demo_url": "https://eventora18.netlify.app"
+    },
+    {
+      "name": "SiteBuilder AI",
+      "description": "An AI-powered website building application.",
+      "technologies": [
+        "TypeScript",
+        "REST APIs",
+        "Better Auth",
+        "PostgreSQL",
+        "Prisma",
+        "Vercel",
+        "Render"
+      ],
+      "github_url": "https://github.com/Ayush-jaiswal18/Site-Builder-AI",
+      "live_demo_url": "https://site-builder-ai-psi.vercel.app/"
+    },
+    {
+      "name": "RTC Draw App",
+      "description": "A collaborative drawing application with room-based communication, JWT authentication, and WebSocket integration.",
+      "technologies": [
+        "Next.js",
+        "Express.js",
+        "WebSockets",
+        "PostgreSQL",
+        "Prisma",
+        "Turborepo"
+      ],
+      "github_url": "https://github.com/Ayush-jaiswal18/RTC_DRAW_APP"
+    },
+    {
+      "name": "AyushAI",
+      "description": "An AI-powered developer portfolio with resume parsing, structured output validation, session-based conversation memory, and FastAPI chat integration.",
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "FastAPI",
+        "Python",
+        "Groq",
+        "Pydantic"
+      ]
+    }
+  ],
+  "skills": {
+    "Languages": [
+      "TypeScript",
+      "JavaScript",
+      "Python"
+    ],
+    "Frontend": [
+      "React",
+      "Next.js",
+      "HTML",
+      "CSS",
+      "Tailwind CSS"
+    ],
+    "Backend": [
+      "Node.js",
+      "Express.js",
+      "FastAPI",
+      "REST APIs",
+      "WebSockets"
+    ],
+    "Databases and ORM": [
+      "PostgreSQL",
+      "MongoDB",
+      "Prisma ORM"
+    ],
+    "AI Engineering": [
+      "LLM Integration",
+      "Prompt Engineering",
+      "Groq API",
+      "Structured Outputs",
+      "Pydantic"
+    ],
+    "Developer Tools": [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Turborepo",
+      "Vercel",
+      "Render"
+    ]
+  },
+  "education": [
+    "B.Tech in Artificial Intelligence, JD College of Engineering and Management, 2023–2027, Nagpur, Maharashtra."
+  ],
+  "experience": [
+    "Full Stack Developer Intern at Progrentures Solution Pvt Ltd, October 2025–March 2026. Developed an online assessment platform with AI-powered proctoring; built React dashboards and Node.js/Express REST APIs; worked with PostgreSQL and MongoDB; used Git and GitHub for collaborative development."
+  ],
+  "achievements": [
+    "First Prize — Mini Project Exhibition for RestyAI.",
+    "Core Member — Gemini Club, GDG On Campus JDCOEM."
+  ]
+}
