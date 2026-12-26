@@ -32,7 +32,7 @@ export type TechnologyName =
   | 'Prisma ORM'
   | 'Jest'
   | 'Better Auth'
-  | 'Vercel'
+  | 'Netlify'
   | 'Render'
   | 'Turborepo'
   | 'Streamlit'
@@ -153,7 +153,7 @@ export const skillGroups: SkillGroup[] = [
       { name: 'GitHub' },
       { name: 'Docker' },
       { name: 'Turborepo' },
-      { name: 'Vercel' },
+      { name: 'Netlify' },
       { name: 'Render' },
     ],
   },

@@ -31,7 +31,7 @@ import streamlitLogo from '../../assets/technology/streamlit.svg'
 import tailwindLogo from '../../assets/technology/tailwindcss.svg'
 import turborepoLogo from '../../assets/technology/turborepo.svg'
 import typescriptLogo from '../../assets/technology/typescript.svg'
-import vercelLogo from '../../assets/technology/vercel.svg'
+import netlifyLogo from '../../assets/technology/vercel.svg'
 
 const brandLogos: Partial<Record<TechnologyName, string>> = {
   React: reactLogo,
@@ -52,7 +52,7 @@ const brandLogos: Partial<Record<TechnologyName, string>> = {
   GitHub: githubLogo,
   Docker: dockerLogo,
   Turborepo: turborepoLogo,
-  Vercel: vercelLogo,
+  Netlify: netlifyLogo,
   Render: renderLogo,
   HTML: htmlLogo,
   CSS: cssLogo,

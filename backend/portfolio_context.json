@@ -28,11 +28,11 @@
         "Better Auth",
         "PostgreSQL",
         "Prisma",
-        "Vercel",
+        "Netlify",
         "Render"
       ],
       "github_url": "https://github.com/Ayush-jaiswal18/Site-Builder-AI",
-      "live_demo_url": "https://site-builder-ai-psi.vercel.app/"
+      "live_demo_url": "https://site-builder-ai-psi.Netlify.app/"
     },
     {
       "name": "RTC Draw App",
@@ -58,7 +58,9 @@
         "Python",
         "Groq",
         "Pydantic"
-      ]
+      ],
+      "github_url": "https://github.com/Ayush-jaiswal18/AI-Portfolio",
+      "live_demo_url": "https://aj-portfolioai.netlify.app/"
     }
   ],
   "skills": {
@@ -98,7 +100,7 @@
       "GitHub",
       "Docker",
       "Turborepo",
-      "Vercel",
+      "Netlify",
       "Render"
     ]
   },

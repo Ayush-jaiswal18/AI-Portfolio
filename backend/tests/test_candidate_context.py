@@ -23,9 +23,17 @@ class PortfolioContextCacheTests(unittest.TestCase):
         )
         self.assertEqual(
             context.projects[1].live_demo_url,
-            "https://site-builder-ai-psi.vercel.app/",
+            "https://site-builder-ai-psi.Netlify.app/",
         )
         self.assertEqual(context.projects[2].live_demo_url, None)
+        self.assertEqual(
+            context.projects[3].github_url,
+            "https://github.com/Ayush-jaiswal18/AI-Portfolio",
+        )
+        self.assertEqual(
+            context.projects[3].live_demo_url,
+            "https://aj-portfolioai.netlify.app/",
+        )
         self.assertIn(
             "First Prize — Mini Project Exhibition for RestyAI.",
             context.achievements,

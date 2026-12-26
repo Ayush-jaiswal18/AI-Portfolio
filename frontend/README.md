@@ -2,7 +2,7 @@
 
 This directory contains the React, TypeScript, and Vite portfolio frontend.
 See the project [README](../README.md) for architecture, local setup, API
-configuration, and Vercel deployment instructions.
+configuration, and Netlify deployment instructions.
 
 ## Commands
 
@@ -13,7 +13,7 @@ npm run dev
 ```
 
 Set `VITE_API_URL` in `.env.local` to the FastAPI origin for local development.
-For production, configure `VITE_API_URL` in Vercel; frontend environment
+For production, configure `VITE_API_URL` in Netlify; frontend environment
 variables are public and must not contain API secrets.
 
 ```powershell

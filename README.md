@@ -10,8 +10,17 @@
 [![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Groq](https://img.shields.io/badge/Groq-LLM-F55036?style=flat-square)](https://groq.com/)
 
+## Live Demo
+
+**[Open the live AyushAI portfolio](https://aj-portfolioai.netlify.app/)**
+
+- Backend API: [https://ai-portfolio-e2oe.onrender.com/](https://ai-portfolio-e2oe.onrender.com/)
+- Swagger documentation: [https://ai-portfolio-e2oe.onrender.com/docs](https://ai-portfolio-e2oe.onrender.com/docs)
+- GitHub repository: [Ayush-jaiswal18/AI-Portfolio](https://github.com/Ayush-jaiswal18/AI-Portfolio)
+
 ## Contents
 
+- [Live Demo](#live-demo)
 - [Features](#features)
 - [Screenshots](#screenshots)
 - [Architecture](#architecture)
@@ -47,8 +56,8 @@ A separate chatbot screenshot is not currently tracked in the repository. Open t
 
 ```mermaid
 flowchart LR
-    Visitor["Recruiter or visitor"] --> UI["React portfolio<br/>Vercel target"]
-    UI -->|POST /chat| API["FastAPI service<br/>Render target"]
+    Visitor["Recruiter or visitor"] --> UI["React portfolio<br/>Netlify production<br/>aj-portfolioai.netlify.app"]
+    UI -->|POST /chat| API["FastAPI service<br/>Render production<br/>ai-portfolio-e2oe.onrender.com"]
     API --> ResumeCache["Resume cache"]
     ResumeCache -->|Cache miss| PDF["Extract PDF text<br/>Redact email and phone"]
     PDF --> Parser["Groq structured resume parser"]
@@ -85,7 +94,7 @@ Portfolio display data lives in `frontend/src/data/`; the backend keeps its own 
 | Chat client and rendering | Axios, react-markdown, remark-gfm |
 | Backend | Python 3.11+, FastAPI, Pydantic, Uvicorn |
 | AI and resume processing | Groq SDK, pypdf |
-| Hosting targets | Vercel (frontend), Render (backend) |
+| Production hosting | Netlify (frontend), Render (backend) |
 
 ## Project structure
 
@@ -247,11 +256,11 @@ Backend tests use mocked Groq responses and do not require a live API key. The b
 
 ### Render backend
 
-The root `render.yaml` describes the FastAPI web service, `/health` readiness check, and externally configured secrets. Create a Render Blueprint using the repository root, set `GROQ_API_KEY` as a secret, and set `CORS_ORIGINS` to the exact Vercel production origin (no path or trailing slash). Keep the resume PDF and `backend/portfolio_context.json` in the service. The Blueprint has automatic deploys disabled.
+The backend is deployed on Render at [https://ai-portfolio-e2oe.onrender.com/](https://ai-portfolio-e2oe.onrender.com/), with interactive API documentation at [https://ai-portfolio-e2oe.onrender.com/docs](https://ai-portfolio-e2oe.onrender.com/docs). The root `render.yaml` describes the FastAPI web service, `/health` readiness check, and externally configured secrets. Configure `GROQ_API_KEY` as a secret and set `CORS_ORIGINS` to `https://aj-portfolioai.netlify.app` (no path or trailing slash). Keep the resume PDF and `backend/portfolio_context.json` in the service. The Blueprint has automatic deploys disabled.
 
-### Vercel frontend
+### Netlify frontend
 
-Create a Vercel project with `frontend/` as its root directory and Vite as the framework preset. Use `npm ci` for installation, `npm run build` for the build command, and `dist` as the output directory. Set `VITE_API_URL` to the Render service origin, then ensure that exact Vercel origin is included in Render's `CORS_ORIGINS`.
+The frontend is deployed on Netlify at [https://aj-portfolioai.netlify.app/](https://aj-portfolioai.netlify.app/). It is built from `frontend/` using `npm ci`, `npm run build`, and `dist` as the output directory. Set `VITE_API_URL` to `https://ai-portfolio-e2oe.onrender.com` and ensure the exact Netlify origin is included in Render's `CORS_ORIGINS`.
 
 The resume download is served from `/resume/Ayush_Jaiswal_Resume_2026.pdf`. The public resume contains contact information; review it before making the portfolio public.
 
