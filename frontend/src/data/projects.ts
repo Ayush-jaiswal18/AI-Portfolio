@@ -100,7 +100,7 @@ export const projects: Project[] = [
     previewKind: 'portfolio',
     screenshot: '/projects/ayushai.webp',
     githubUrl: 'https://github.com/Ayush-jaiswal18/AI-Portfolio',
-    liveDemoUrl: 'https://aj-portfolioai.netlify.app/',
+    liveDemoUrl: 'https://aj-portfolioai.vercel.app/',
     status: 'Live',
   },
 ]
