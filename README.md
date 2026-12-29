@@ -12,7 +12,7 @@
 
 ## Live Demo
 
-**[Open the live AyushAI portfolio](https://aj-portfolioai.vercel.app/)**
+**[Open the live AyushAI portfolio](https://www.ayushjaiswal18.dev/)**
 
 - Backend API: [https://ai-portfolio-e2oe.onrender.com/](https://ai-portfolio-e2oe.onrender.com/)
 - Swagger documentation: [https://ai-portfolio-e2oe.onrender.com/docs](https://ai-portfolio-e2oe.onrender.com/docs)
